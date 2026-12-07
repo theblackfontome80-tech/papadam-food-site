@@ -1,6 +1,6 @@
 {
-  "version": 1795808005799,
-  "updated": "2026-11-27T19:33:25.000Z",
+  "version": 1796677678266,
+  "updated": "2026-12-07T21:07:58.266Z",
   "categories": [
     {
       "id": "naan",
@@ -10,75 +10,69 @@
         {
           "id": "naan-chawarma",
           "name": "Naan Chawarma",
-          "price": 9.0,
+          "price": 10,
           "desc": "Chawarma de dinde tranché fin, crudités fraîches, roulé dans un naan tiède.",
           "featured": true,
           "img": {
-            "src": "/assets/img/naan-chawarma-900.webp",
-            "srcset": "/assets/img/naan-chawarma-480.webp 480w, /assets/img/naan-chawarma-900.webp 900w",
-            "w": 900,
-            "h": 781
+            "src": "/media/naan-chawarma-mxdrcwyc.jpg",
+            "w": 1200,
+            "h": 800
           }
         },
         {
           "id": "naan-kebab-de-buf",
           "name": "Naan Kebab de Bœuf",
-          "price": 11,
+          "price": 13,
           "desc": "Kebab de bœuf grillé, crudités croquantes, naan moelleux. Le plus gourmand de la famille.",
           "featured": true,
           "img": {
-            "src": "/assets/img/hero-kebab-naan-640.webp",
-            "srcset": "/assets/img/hero-kebab-naan-640.webp 640w",
-            "w": 640,
-            "h": 427
+            "src": "/media/naan-kebab-de-b-uf-mxdrdm64.jpg",
+            "w": 1200,
+            "h": 800
           }
         },
         {
           "id": "naan-chich-taouk",
           "name": "Naan Chich Taouk",
-          "price": 9.5,
+          "price": 11,
           "desc": "Brochettes de poulet marinées et grillées, crudités, naan chaud.",
           "img": {
-            "src": "/assets/img/naan-chich-taouk-900.webp",
-            "srcset": "/assets/img/naan-chich-taouk-480.webp 480w, /assets/img/naan-chich-taouk-900.webp 900w",
-            "w": 900,
-            "h": 802
+            "src": "/media/naan-chich-taouk-mxdreppx.jpg",
+            "w": 1200,
+            "h": 800
           }
         },
         {
           "id": "naan-cordon-bleu",
           "name": "Naan Cordon Bleu",
-          "price": 9.5,
+          "price": 11,
           "desc": "Cordon bleu doré et croustillant, crudités, enveloppé dans un naan bien chaud.",
           "img": {
-            "src": "/assets/img/naan-cordon-bleu-900.webp",
-            "srcset": "/assets/img/naan-cordon-bleu-480.webp 480w, /assets/img/naan-cordon-bleu-900.webp 900w",
-            "w": 900,
-            "h": 600
+            "src": "/media/naan-cordon-bleu-mxdrf5rs.jpg",
+            "w": 1200,
+            "h": 800
           }
         },
         {
           "id": "naan-nuggets",
           "name": "Naan Nuggets",
-          "price": 9.5,
+          "price": 10,
           "desc": "Nuggets de poulet croustillants et crudités dans un naan bien chaud.",
           "img": {
-            "src": "/assets/img/naan-nuggets-900.webp",
-            "srcset": "/assets/img/naan-nuggets-480.webp 480w, /assets/img/naan-nuggets-900.webp 900w",
-            "w": 900,
-            "h": 781
+            "src": "/media/naan-nuggets-mxdrfgmo.jpg",
+            "w": 1200,
+            "h": 800
           }
         },
         {
           "id": "naan-poulet-pane",
           "name": "Naan Poulet Pané",
-          "price": 10,
+          "price": 11,
           "desc": "Poulet pané croustillant, crudités, naan tendre et légèrement grillé.",
           "img": {
-            "src": "/assets/img/naan-papadam-wrap-900.webp",
-            "srcset": "/assets/img/naan-papadam-wrap-480.webp 480w, /assets/img/naan-papadam-wrap-900.webp 900w",
-            "w": 900,
-            "h": 588
+            "src": "/media/naan-poulet-pane-mxdrg24n.jpg",
+            "w": 800,
+            "h": 1200
           }
         }
       ]
